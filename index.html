@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf5ff">
+  <meta name="description" content="The Moon and Bucks Cafe — waffles, shakes, fries, momos and good vibes in Crossing Republic. Explore the menu or spin the waffle wheel to find your next treat.">
+  <meta name="keywords" content="The Moon and Bucks Cafe, waffles Crossing Republic, waffle cafe, shakes, fries, momos">
+  <title>The Moon and Bucks Cafe | Can't decide what to get?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-strip">✦ WAFFLES THAT MAKE YOUR DAY ✦ &nbsp; GOOD VIBES ONLY &nbsp; ✦</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="The Moon and Bucks Cafe home">
+      <img src="images/moon-and-bucks-logo.webp" alt="The Moon and Bucks Cafe logo">
+      <span class="brand-name">THE MOON <b>&amp;</b> BUCKS <small>CAFÉ · WAFFLES · SHAKES</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#spin">Waffle roulette</a>
+      <a href="#story">Our story</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="header-order" href="https://wa.me/918800147472?text=Hi%20Moon%20and%20Bucks%20Cafe!%20I%27d%20like%20to%20know%20more%20about%20the%20menu." target="_blank" rel="noopener">Let's waffle <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="pill"><span class="pill-dot"></span> YOUR NEIGHBOURHOOD WAFFLE STOP</div>
+        <h1>Can't decide<br>what to get?<br><span>Let us help!</span></h1>
+        <p class="hero-description">Chocolate-loaded waffles, creamy shakes and crispy little happiness bombs. Come hungry, leave happy.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#spin">Spin the waffle wheel <span>↻</span></a>
+          <a class="btn btn-secondary" href="#menu">Explore the menu <span>↓</span></a>
+        </div>
+        <div class="hero-footnote">✦ Student-friendly treats &nbsp; · &nbsp; Made for your cravings</div>
+      </div>
+      <div class="hero-visual">
+        <div class="blue-splat splat-one">YUM!</div>
+        <div class="hero-logo-card">
+          <img src="images/moon-and-bucks-logo.webp" alt="The Moon and Bucks Cafe illustrated logo">
+        </div>
+        <div class="floating-sticker sticker-top">WAFFLE<br>O'CLOCK</div>
+        <div class="floating-sticker sticker-bottom">♡ EXTRA<br>CHOCOLATE</div>
+        <span class="star star-one">✦</span><span class="star star-two">✧</span><span class="star star-three">✦</span>
+      </div>
+    </section>
+
+    <section class="quick-info" aria-label="Cafe information">
+      <div><span class="info-icon">◷</span><p><small>OPEN DAILY</small><strong>3:00 PM – 11:30 PM</strong></p></div>
+      <div><span class="info-icon">☎</span><p><small>CALL / WHATSAPP</small><strong>88001 47472</strong></p></div>
+      <div><span class="info-icon">⌖</span><p><small>LOCAL DELIVERY</small><strong>Crossing Republic · 1–2 km</strong></p></div>
+    </section>
+
+    <section class="spin-section section-pad" id="spin">
+      <div class="section-kicker">THE BIG WAFFLE QUESTION</div>
+      <h2>Can't decide what to get?<br><span>Let us help!</span></h2>
+      <p class="section-lead">Give the wheel a spin and let fate pick your next waffle. No overthinking. Just good eating.</p>
+      <div class="spin-layout">
+        <div class="wheel-area">
+          <div class="wheel-pointer" aria-hidden="true"></div>
+          <div class="wheel-shell">
+            <canvas id="waffleWheel" width="600" height="600" aria-label="Waffle selection wheel with eight waffle flavours"></canvas>
+            <div class="wheel-center">MOON<br><span>&amp;</span><br>BUCKS</div>
+          </div>
+          <div class="wheel-shadow"></div>
+        </div>
+        <div class="spin-copy">
+          <div class="mini-label">YOUR CRAVING, OUR COMMAND ✦</div>
+          <h3>One spin.<br><em>One delicious answer.</em></h3>
+          <p>Not sure what your taste buds want? We've put some waffle favourites on the wheel. Tap spin and see what you get!</p>
+          <button class="btn btn-spin" id="spinButton" type="button"><span class="spin-icon">↻</span> SPIN THE WHEEL</button>
+          <p class="spin-hint" id="spinHint" aria-live="polite">Ready when you are. The waffle gods await.</p>
+          <div class="result-card" id="resultCard" hidden aria-live="polite">
+            <div class="result-eyebrow">THE WHEEL HAS SPOKEN</div>
+            <div class="result-name" id="resultName">Triple Chocolate</div>
+            <p id="resultDescription">A chocolate lover's dream.</p>
+            <a class="btn btn-result" id="resultOrder" href="https://wa.me/918800147472" target="_blank" rel="noopener">Ask about this waffle ↗</a>
+          </div>
+        </div>
+      </div>
+      <p class="wheel-note">Wheel picks are for fun. Availability and prices may vary — WhatsApp the café to confirm.</p>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><div class="section-kicker">A MENU FULL OF MOOD-BOOSTERS</div><h2>Pick your<br><span>kind of happy.</span></h2></div>
+        <p>From signature chocolate waffles to chilled shakes and savoury bites — there's a little something for every craving.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter menu categories">
+        <button class="filter active" data-filter="all" type="button">Everything</button>
+        <button class="filter" data-filter="waffles" type="button">🧇 Waffles</button>
+        <button class="filter" data-filter="shakes" type="button">🥤 Shakes</button>
+        <button class="filter" data-filter="savoury" type="button">🍟 Fries & momos</button>
+        <button class="filter" data-filter="drinks" type="button">🧋 Drinks</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card bestseller" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 01</span><b>OWNER'S BESTSELLER</b></div><h3>Triple Chocolate</h3><p>Triple the chocolate, triple the happiness.</p><strong>₹100</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 02</span><b>FAN FAVOURITE</b></div><h3>Rocky Rocks</h3><p>A crunchy, chocolatey treat.</p><strong>₹130</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 03</span><b>COOKIE CRAVING</b></div><h3>Cookies &amp; Cream</h3><p>Cookie pieces meet waffle goodness.</p><strong>₹130</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 04</span><b>RICH &amp; CREAMY</b></div><h3>Nutella</h3><p>A hazelnut-chocolate classic.</p><strong>₹140</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 05</span><b>THE CLASSIC</b></div><h3>Oreo</h3><p>Crunchy cookies in every bite.</p><strong>₹100</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 06</span><b>PREMIUM</b></div><h3>Lotus Biscoff</h3><p>Caramelised biscuit indulgence.</p><strong>₹160</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 07</span><b>SPECIAL</b></div><h3>Kunafa</h3><p>A special treat for extra-indulgent days.</p><strong>₹220</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 08</span><b>FRUITY</b></div><h3>Strawberry / Blueberry</h3><p>A fruity twist on waffle time.</p><strong>₹130</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 09</span><b>WHITE CHOCOLATE</b></div><h3>White Choco Chip</h3><p>Sweet, smooth and full of chips.</p><strong>₹100</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 10</span><b>CRUNCH TIME</b></div><h3>KitKat</h3><p>A crispy chocolate-waffle favourite.</p><strong>₹100</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 11</span><b>CLASSIC</b></div><h3>Milk Choco Chip</h3><p>Chocolate chips, warm waffle, instant joy.</p><strong>₹100</strong></article>
+        <article class="menu-card" data-category="waffles"><div class="menu-card-top"><span>WAFFLE · 12</span><b>COFFEE LOVER</b></div><h3>Coffee</h3><p>A little coffee kick with your sweet fix.</p><strong>₹140</strong></article>
+
+        <article class="menu-card" data-category="shakes"><div class="menu-card-top"><span>SHAKE · 01</span><b>POPULAR PICK</b></div><h3>Oreo Shake</h3><p>Cool, creamy and cookie-loaded.</p><strong>₹100</strong></article>
+        <article class="menu-card" data-category="shakes"><div class="menu-card-top"><span>SHAKE · 02</span><b>FRUITY</b></div><h3>Strawberry Shake</h3><p>A sweet and creamy classic.</p><strong>₹80</strong></article>
+        <article class="menu-card" data-category="shakes"><div class="menu-card-top"><span>SHAKE · 03</span><b>CLASSIC</b></div><h3>Butterscotch Shake</h3><p>Smooth, sweet and satisfying.</p><strong>₹80</strong></article>
+        <article class="menu-card" data-category="shakes"><div class="menu-card-top"><span>SHAKE · 04</span><b>COFFEE FIX</b></div><h3>Cold Coffee</h3><p>Your chilled coffee pick-me-up.</p><strong>₹100</strong></article>
+        <article class="menu-card" data-category="shakes"><div class="menu-card-top"><span>SHAKE · 05</span><b>CHOCOLATE</b></div><h3>Choco Chip / Choco Oreo</h3><p>Chocolatey, chilled and delicious.</p><strong>₹100</strong></article>
+
+        <article class="menu-card" data-category="savoury"><div class="menu-card-top"><span>FRIES · 01</span><b>CLASSIC</b></div><h3>Salted Fries</h3><p>Golden, crispy and perfectly salted.</p><strong>₹80</strong></article>
+        <article class="menu-card" data-category="savoury"><div class="menu-card-top"><span>FRIES · 02</span><b>SPICY</b></div><h3>Peri-Peri Fries</h3><p>A little kick with every bite.</p><strong>₹100</strong></article>
+        <article class="menu-card" data-category="savoury"><div class="menu-card-top"><span>FRIES · 03</span><b>CHEESY</b></div><h3>Cheesy / Tandoori Fries</h3><p>Big flavour for snack-time cravings.</p><strong>₹100</strong></article>
+        <article class="menu-card" data-category="savoury"><div class="menu-card-top"><span>MOMOS · 01</span><b>CRISPY</b></div><h3>Veg Fried Momos</h3><p>A crispy twist on a street-food favourite.</p><strong>₹110</strong></article>
+        <article class="menu-card" data-category="savoury"><div class="menu-card-top"><span>MOMOS · 02</span><b>HEARTY</b></div><h3>Paneer / Soyabean Momos</h3><p>Two hearty vegetarian options.</p><strong>₹120</strong></article>
+        <article class="menu-card" data-category="savoury"><div class="menu-card-top"><span>SNACKS · 01</span><b>QUICK BITES</b></div><h3>Veg Nuggets / Veg Kebab</h3><p>Easy-going savoury snacks.</p><strong>₹100</strong></article>
+
+        <article class="menu-card" data-category="drinks"><div class="menu-card-top"><span>ICED · 01</span><b>REFRESHING</b></div><h3>Mint Mojito</h3><p>A cool minty refresh.</p><strong>₹90</strong></article>
+        <article class="menu-card" data-category="drinks"><div class="menu-card-top"><span>ICED · 02</span><b>CLASSIC</b></div><h3>Lemon / Peach Iced Tea</h3><p>Tea, ice and a refreshing finish.</p><strong>₹90</strong></article>
+        <article class="menu-card" data-category="drinks"><div class="menu-card-top"><span>ICED · 03</span><b>FRUITY</b></div><h3>Watermelon / Strawberry Mint</h3><p>Fruit-forward chilled sips.</p><strong>₹100</strong></article>
+        <article class="menu-card" data-category="drinks"><div class="menu-card-top"><span>HOT · 01</span><b>WARM &amp; COSY</b></div><h3>Cappuccino / Hot Chocolate</h3><p>Warm drinks for cosy moments.</p><strong>Ask for price</strong></article>
+        <article class="menu-card" data-category="drinks"><div class="menu-card-top"><span>HOT · 02</span><b>COFFEE BAR</b></div><h3>Café Mocha / Hot Choco Hazelnut</h3><p>Warm, chocolatey café favourites.</p><strong>Ask for price</strong></article>
+      </div>
+      <p class="menu-disclaimer">Menu items and prices are based on the menu photos shared. Please confirm current availability and prices with the café.</p>
+    </section>
+
+    <section class="story-section section-pad" id="story">
+      <div class="story-image-wrap">
+        <img src="images/cafe-menu-board.jpg" alt="The Moon and Bucks Cafe's waffle cart and menu" onerror="this.style.display='none'">
+        <div class="story-image-fallback">WAFFLES <span>&amp;</span><br>GOOD VIBES</div>
+      </div>
+      <div class="story-copy">
+        <div class="section-kicker">A SMALL CART. A BIG CRAVING.</div>
+        <h2>Born from a<br><span>love for waffles.</span></h2>
+        <p>The idea began when the owner noticed how many people were stopping by a Belgian waffle outlet near the restaurant where he worked. He saw a chance to bring those late-evening waffle cravings closer to home.</p>
+        <p>Starting around two years ago with just waffles and shakes, the menu has grown to include fries, fried momos and refreshing drinks. The mission stays the same: make the treats people love a little easier on the pocket.</p>
+        <div class="story-quote">“Good treats shouldn't have to break the bank.”</div>
+      </div>
+    </section>
+
+    <section class="delivery-banner">
+      <div><div class="section-kicker">YOUR CRAVINGS, AT YOUR DOOR</div><h2>Too comfy to step out?</h2><p>We offer local delivery within approximately 1–2 km. Minimum order value: <b>₹400</b>. Delivery is handled directly by the owner.</p></div>
+      <a class="btn btn-light" href="https://wa.me/918800147472?text=Hi%20Moon%20and%20Bucks%20Cafe!%20I%27d%20like%20to%20place%20a%20delivery%20order." target="_blank" rel="noopener">Order on WhatsApp ↗</a>
+    </section>
+
+    <section class="visit-section section-pad" id="visit">
+      <div>
+        <div class="section-kicker">COME THROUGH, WAFFLE LOVER</div>
+        <h2>Catch you<br><span>after class?</span></h2>
+        <div class="visit-details">
+          <p><small>OPENING HOURS</small><b>Daily · 3:00 PM – 11:30 PM</b></p>
+          <p><small>CALL / WHATSAPP</small><b>+91 88001 47472</b></p>
+          <p><small>DELIVERY</small><b>Approx. 1–2 km · Minimum order ₹400</b></p>
+        </div>
+        <a class="btn btn-primary" href="https://wa.me/918800147472" target="_blank" rel="noopener">Say hello ↗</a>
+      </div>
+      <div class="visit-logo"><img src="images/moon-and-bucks-logo.webp" alt="The Moon and Bucks Cafe logo"><span>WAFFLES THAT MAKE YOUR DAY!</span></div>
+    </section>
+  </main>
+
+  <footer><a href="#home">THE MOON &amp; BUCKS CAFÉ</a><span>Good Vibes Only. ✦</span><span>© <span id="year"></span> The Moon and Bucks Cafe</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
